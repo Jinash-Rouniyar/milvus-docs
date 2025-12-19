@@ -20,6 +20,7 @@ PyMilvus model library integrates rerank functions to optimize the order of resu
 | [Voyage](https://milvus.io/api-reference/pymilvus/v2.4.x/Rerankers/VoyageRerankFunction/VoyageRerankFunction.md)        | API                 |
 | [Cohere](https://milvus.io/api-reference/pymilvus/v2.4.x/Rerankers/CohereRerankFunction/CohereRerankFunction.md)          | API                 |
 | [Jina AI](https://milvus.io/api-reference/pymilvus/v2.4.x/Rerankers/JinaRerankFunction/JinaRerankFunction.md)          | API                 |
+| [Contextual AI](rerankers-contextualai.md)          | API                 |
 
 <div class="alert note">
 

@@ -1,6 +1,6 @@
 ---
 id: rerankers-cross-encoder.md
-order: 4
+order: 5
 summary: Milvus supports Cross Encoder reranker models through the `CrossEncoderRerankFunction` class. This functionality allows you to score the relevance of query-document pairs effectively.
 title: Cross Encoder
 ---

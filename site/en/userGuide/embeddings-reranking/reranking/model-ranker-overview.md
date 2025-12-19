@@ -109,6 +109,17 @@ Milvus supports the following model service providers for reranking, each with d
 </ul></td>
      <td><p>Technical documentation search system processing lengthy manuals and papers that need intelligent segmentation and overlap control</p></td>
    </tr>
+   <tr>
+     <td><p>Contextual AI</p></td>
+     <td><p>Applications requiring instruction-following reranking with multilingual support</p></td>
+     <td><ul>
+<li><p>Instruction-following reranking capabilities</p></li>
+<li><p>Multilingual support for diverse content</p></li>
+<li><p>Customizable ranking instructions</p></li>
+<li><p>Metadata-aware reranking</p></li>
+</ul></td>
+     <td><p>Global content platform requiring intelligent reranking with custom instructions across multiple languages</p></td>
+   </tr>
 </table>
 
 For detailed information about implementation of each model service, refer to the dedicated documentation:
@@ -122,6 +133,8 @@ For detailed information about implementation of each model service, refer to th
 - [Voyage AI Ranker](voyage-ai-ranker.md)
 
 - [SiliconFlow Ranker](siliconflow-ranker.md)
+
+- [Contextual AI Ranker](contextualai-ranker.md)
 
 ## Implementation
 
