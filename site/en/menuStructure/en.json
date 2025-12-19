@@ -1155,13 +1155,19 @@
                   {
                     "label": "Cohere Ranker",
                     "id": "cohere-ranker.md",
-                    "order": 3,
+                "order": 3,
                     "children": []
                   },
+              {
+                "label": "Contextual AI Ranker",
+                "id": "contextualai-ranker.md",
+                "order": 4,
+                "children": []
+              },
                   {
                     "label": "Voyage AI Ranker",
                     "id": "voyage-ai-ranker.md",
-                    "order": 4,
+                "order": 6,
                     "children": []
                   },
                   {
@@ -2019,21 +2025,27 @@
                 "children": []
               },
               {
+                "label": "Contextual AI",
+                "id": "rerankers-contextualai.md",
+                "order": 3,
+                "children": []
+              },
+              {
                 "label": "Cross Encoder",
                 "id": "rerankers-cross-encoder.md",
-                "order": 3,
+                "order": 4,
                 "children": []
               },
               {
                 "label": "Voyage",
                 "id": "rerankers-voyage.md",
-                "order": 4,
+                "order": 5,
                 "children": []
               },
               {
                 "label": "Jina AI",
                 "id": "rerankers-jina.md",
-                "order": 5,
+                "order": 6,
                 "children": []
               }
             ]
@@ -2309,6 +2321,12 @@
             "id": "AIMon_milvus_integration.md",
             "order": 5,
             "children": []
+          },
+          {
+            "label": "Contextual AI LMUnit",
+            "id": "evaluation_with_contextual_ai_lmunit.md",
+            "order": 6,
+            "children": []
           }
         ]
       },
@@ -2430,6 +2448,12 @@
             "label": "DeepSeek",
             "id": "build_RAG_with_milvus_and_deepseek.md",
             "order": 8,
+            "children": []
+          },
+          {
+            "label": "Contextual AI GLM",
+            "id": "build_RAG_with_milvus_and_contextual_ai_glm.md",
+            "order": 9,
             "children": []
           }
         ]
@@ -2555,9 +2579,15 @@
             "children": []
           },
           {
+            "label": "Contextual AI Parser",
+            "id": "build_RAG_with_milvus_and_contextual_ai_parser.md",
+            "order": 13,
+            "children": []
+          },
+          {
             "label": "LangExtract",
             "id": "langextract_milvus_demo.md",
-            "order": 13,
+            "order": 14,
             "children": []
           }
         ]
